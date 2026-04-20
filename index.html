@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everton Cerbelo | Gestor de Vendas Ademicon</title>
+    <meta name="description" content="Planeje seu futuro hoje com Everton Cerbelo. Conquiste seu Imóvel ou Veículo sem pagar juros através do Consórcio Ademicon.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo-area">
+                <img src="img/logo.png" alt="Ademicon Logo" class="main-logo">
+                <div class="logo-everton">Everton Cerbelo</div>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">Início</a>
+                <a href="#modalidades">Planos</a>
+                <a href="#historia">História</a>
+                <a href="#como-funciona">Como Funciona</a>
+                <a href="#beneficios">Vantagens</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Alternar modo claro/escuro">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#agendamento" class="btn-agendar">Agendar Consultoria</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Elementos flutuantes (Wow effect) -->
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">🎯</span>
+                    <span class="badge-text">Lógico que dá.</span>
+                </div>
+                <h1 class="hero-title">
+                    O <span>futuro</span> que você deseja,<br> 
+                    no <span>tempo</span> que você planeja.
+                </h1>
+                <p class="hero-subtitle">Conquiste seu imóvel, veículo ou projeto <strong>sem pagar juros</strong>. O consórcio inteligente que transforma sua vida.</p>
+                <div class="hero-actions">
+                    <a href="https://wa.me/5541999999999" class="btn btn-glow" style="margin-right: 10px;"><i class="fab fa-whatsapp"></i> Simular Agora</a>
+                    <a href="#como-funciona" class="btn btn-outline-glass"><i class="fas fa-play" style="font-size: 0.8rem;"></i> Como Funciona</a>
+                    <div class="hero-stats">
+                        <div class="stat-item"><i class="fas fa-check-circle" style="color: #4ade80;"></i> Zero Juros Reais</div>
+                        <div class="stat-item"><i class="fas fa-shield-alt" style="color: #60a5fa;"></i> 100% Seguro</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="glass-float-card floating-anim">
+                    <div class="glass-float-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="glass-float-info">
+                        <strong>Líder de Mercado</strong>
+                        <span>+ de 30 Anos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modalidades Section -->
+    <section class="section-padding" id="modalidades">
+        <div class="container">
+            <div class="section-title">
+                <h2>O que você deseja conquistar hoje?</h2>
+                <p>Soluções inteligentes para cada momento da sua vida.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-img" style="background-image: url('img/house.png');"></div>
+                    <div class="card-content">
+                        <h3>🏠 Imóveis</h3>
+                        <p>Casa própria, apartamento, terreno, construção ou reforma. Invista no seu patrimônio de forma estratégica.</p>
+                        <a href="https://wa.me/5541999999999" style="display: block; margin-top: 15px; color: var(--primary);">Saiba mais →</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img" style="background-image: url('img/car.png');"></div>
+                    <div class="card-content">
+                        <h3>🚗 Veículos</h3>
+                        <p>Carros zero ou seminovos, motos e frotas. Troque de carro com planejamento e sem pagar o dobro no final.</p>
+                        <a href="https://wa.me/5541999999999" style="display: block; margin-top: 15px; color: var(--primary);">Saiba mais →</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img" style="background-image: url('img/services.png');"></div>
+                    <div class="card-content">
+                        <h3>🎓 Serviços</h3>
+                        <p>Viagens, cirurgias, festas de casamento e estudos. O crédito para você viver suas melhores experiências.</p>
+                        <a href="https://wa.me/5541999999999" style="display: block; margin-top: 15px; color: var(--primary);">Saiba mais →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section class="section-padding how-it-works" id="como-funciona">
+        <div class="container">
+            <div class="section-title">
+                <h2>Caminho para sua Conquista</h2>
+                <p>O consórcio é simples, seguro e planejado. Veja como funciona:</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">01</div>
+                    <h3>Escolha do Plano</h3>
+                    <p>Definimos juntos o valor do crédito e a parcela que melhor se encaixa no seu orçamento mensal.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">02</div>
+                    <h3>Sorteios e Lances</h3>
+                    <p>Participe mensalmente das assembleias. Você pode ser contemplado por sorteio ou ofertar um lance para antecipar sua conquista.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">03</div>
+                    <h3>Contemplação</h3>
+                    <p>Ao ser contemplado, você recebe sua carta de crédito e tem o poder de compra à vista em mãos.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">04</div>
+                    <h3>Realização</h3>
+                    <p>Com o crédito disponível, você adquire seu bem e continua pagando as parcelas restantes, agora desfrutando do seu patrimônio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authority Section -->
+    <section class="section-padding authority" id="sobre">
+        <div class="container">
+            <div class="flex-center">
+                <div class="authority-img">
+                    <img src="img/hero.png" alt="Everton Cerbelo - Gestor de Vendas">
+                </div>
+                <div class="authority-content">
+                    <h2>Quem é Everton Cerbelo?</h2>
+                    <p>"Sou Everton Cerbelo, Gestor de Vendas especialista na Ademicon. Meu propósito não é apenas vender consórcios, mas sim ser o seu consultor financeiro."</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> Especialista em planejamento financeiro.</li>
+                        <li><i class="fas fa-check-circle"></i> Loja física em Piraquara: Atendimento olho no olho.</li>
+                        <li><i class="fas fa-check-circle"></i> Parceria Ademicon: Mais de 30 anos de solidez.</li>
+                    </ul>
+                    <a href="https://wa.me/5541999999999" class="btn btn-outline"><i class="fas fa-map-marker-alt"></i> Agende um café na loja</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History & Advantages Section -->
+    <section class="section-padding history-advantages" id="historia">
+        <div class="container">
+            <div class="section-title">
+                <h2>Liderança e Tradição: Conheça a Ademicon</h2>
+                <p>Mais de 30 anos transformando o mercado de investimentos no Brasil.</p>
+            </div>
+            <div class="flex-center">
+                <div class="history-content">
+                    <h3>Pioneirismo que gera resultados</h3>
+                    <p>Fundada em 1991 em Curitiba, a Ademicon (antiga Ademilar) foi a primeira administradora do Brasil a focar especificamente no consórcio de imóveis. Hoje, somos a <strong>maior administradora independente do país</strong> em créditos ativos.</p>
+                    <p>Nossa história é pautada na inovação e na segurança, oferecendo uma alternativa sólida e inteligente aos juros abusivos do sistema bancário tradicional.</p>
+                    
+                    <div class="advantages-grid-mini">
+                        <div class="adv-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Pioneira no Brasil</h4>
+                                <p>Primeira focada em imóveis e líder de mercado.</p>
+                            </div>
+                        </div>
+                        <div class="adv-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Segurança Total</h4>
+                                <p>Autorizada e fiscalizada pelo Banco Central do Brasil.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="highlights-card">
+                    <h3>Por que nossos preços são imbatíveis?</h3>
+                    <ul class="highlights-list">
+                        <li><span>0%</span> Juros Reais</li>
+                        <li><span>100%</span> Poder de Compra à Vista</li>
+                        <li><span>Economia</span> de até 10x vs Financiamentos</li>
+                        <li><span>Flexibilidade</span> de prazos e parcelas</li>
+                    </ul>
+                    <a href="#agendamento" class="btn btn-primary" style="width: 100%; margin-top: 20px;">Quero Economizar Agora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="section-padding benefits" id="beneficios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Por que o Consórcio é a escolha inteligente?</h2>
+            </div>
+            <div class="grid-3">
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-percent"></i></div>
+                    <div>
+                        <h3>Zero Juros</h3>
+                        <p>Taxa de administração inferior aos juros abusivos de financiamentos bancários.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-sliders-h"></i></div>
+                    <div>
+                        <h3>Flexibilidade</h3>
+                        <p>Você escolhe o valor da carta de crédito e o prazo que cabe no seu bolso.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-wallet"></i></div>
+                    <div>
+                        <h3>Poder de Compra</h3>
+                        <p>Contemplado, você negocia o preço à vista e obtém os melhores descontos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scheduling Section -->
+    <section class="section-padding booking-section" id="agendamento">
+        <div class="container">
+            <div class="flex-center">
+                <div class="booking-content">
+                    <h2>Reserve sua Consultoria Gratuita</h2>
+                    <p>Escolha o melhor dia e horário para conversarmos sobre seus planos. O atendimento pode ser presencial na loja de Piraquara ou por videochamada.</p>
+                    <div class="booking-form">
+                        <form action="#">
+                            <div class="form-group">
+                                <label>Seu Nome Completo</label>
+                                <input type="text" placeholder="Ex: João Silva" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Qual o seu objetivo?</label>
+                                <select>
+                                    <option>Consórcio de Imóveis</option>
+                                    <option>Consórcio de Veículos</option>
+                                    <option>Consórcio de Serviços</option>
+                                    <option>Investimento/Aposentadoria</option>
+                                </select>
+                            </div>
+                            <div class="flex-center" style="gap: 20px;">
+                                <div class="form-group" style="flex: 1;">
+                                    <label>Data</label>
+                                    <input type="date" required>
+                                </div>
+                                <div class="form-group" style="flex: 1;">
+                                    <label>Horário</label>
+                                    <input type="time" required>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Confirmar Agendamento</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="booking-info">
+                    <div class="info-card">
+                        <i class="fas fa-coffee"></i>
+                        <h4>Consultoria VIP</h4>
+                        <p>Análise técnica detalhada do seu perfil financeiro sem custos.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-video"></i>
+                        <h4>Online ou Presencial</h4>
+                        <p>Você escolhe como prefere ser atendido no conforto da sua casa ou na nossa loja.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-padding faq" id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Dúvidas Frequentes</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">O consórcio demora muito para sair? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">Depende da sua estratégia. Através de lances, você pode antecipar a contemplação em poucos meses. O consórcio é planejamento.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Preciso comprovar renda no início? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">Para aderir ao grupo não é necessário, mas a análise de crédito é realizada no momento da contemplação para a liberação do bem.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Posso usar meu FGTS? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">Sim! No consórcio de imóveis, você pode usar seu saldo do FGTS tanto para ofertar lances quanto para abater o saldo devedor.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-padding" id="depoimentos">
+        <div class="container">
+            <div class="section-title">
+                <h2>O que nossos clientes dizem</h2>
+            </div>
+            <div class="grid-3">
+                <div class="testimonial-card">
+                    <p>"O Everton me ajudou a planejar minha casa própria quando eu achei que financiamento era a única opção. Economizei milhares de reais em juros!"</p>
+                    <div class="testimonial-author">Ricardo M.</div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Atendimento impecável e transparente. A Ademicon Piraquara é referência de confiança na região."</p>
+                    <div class="testimonial-author">Juliana S.</div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Comprei meu caminhão para a empresa através da consultoria do Everton. Processo rápido e sem burocracia."</p>
+                    <div class="testimonial-author">Marcos T.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="img/logo.png" alt="Ademicon Logo" style="height: 40px; margin-bottom: 20px;">
+                    <p>Consultoria especializada com Everton Cerbelo.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>Atendimento</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua Principal, 123 - Piraquara, PR</p>
+                    <p><i class="fas fa-clock"></i> Seg a Sex: 09h às 18h</p>
+                    <p><i class="fas fa-phone"></i> (41) 9XXXX-XXXX</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Links</h4>
+                    <p><a href="#home">Início</a></p>
+                    <p><a href="#modalidades">Planos</a></p>
+                    <p><a href="#beneficios">Vantagens</a></p>
+                    <p><a href="https://wa.me/5541999999999" style="color: var(--primary);">📲 Falar no WhatsApp</a></p>
+                </div>
+            </div>
+            <div class="disclaimer">
+                <p>A Ademicon Consórcio e Investimento é uma administradora autorizada e fiscalizada pelo Banco Central do Brasil. Imagens meramente ilustrativas.</p>
+                <p style="margin-top: 10px;">&copy; 2024 Everton Cerbelo - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+        const icon = themeToggle.querySelector('i');
+
+        // Check for saved theme
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') {
+            body.classList.add('light-mode');
+            icon.classList.replace('fa-moon', 'fa-sun');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('light-mode');
+            
+            if (body.classList.contains('light-mode')) {
+                localStorage.setItem('theme', 'light');
+                icon.classList.replace('fa-moon', 'fa-sun');
+            } else {
+                localStorage.setItem('theme', 'dark');
+                icon.classList.replace('fa-sun', 'fa-moon');
+            }
+        });
+    </script>
+</body>
+</html>

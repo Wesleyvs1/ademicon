@@ -1,0 +1,12 @@
+{
+  "name": "ademicon-landing-page",
+  "version": "1.0.0",
+  "description": "Landing Page para Everton Cerbelo | Ademicon",
+  "main": "index.html",
+  "scripts": {
+    "dev": "browser-sync start --server --files '*.html, *.css, img/*'"
+  },
+  "devDependencies": {
+    "browser-sync": "^2.29.3"
+  }
+}
